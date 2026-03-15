@@ -1,0 +1,50 @@
+{
+  "model": "claude-haiku-4-5",
+  "results": [
+    {
+      "file": "sample_1_hiragana.txt",
+      "input_tokens": 960,
+      "output_tokens": 4
+    },
+    {
+      "file": "sample_2_kanji_technical.txt",
+      "input_tokens": 808,
+      "output_tokens": 4
+    },
+    {
+      "file": "sample_3_mixed.txt",
+      "input_tokens": 774,
+      "output_tokens": 4
+    },
+    {
+      "file": "sample_A_news.txt",
+      "input_tokens": 962,
+      "output_tokens": 4
+    },
+    {
+      "file": "sample_B_legal.txt",
+      "input_tokens": 858,
+      "output_tokens": 4
+    },
+    {
+      "file": "sample_C_literary.txt",
+      "input_tokens": 842,
+      "output_tokens": 4
+    },
+    {
+      "file": "sample_D_business.txt",
+      "input_tokens": 681,
+      "output_tokens": 4
+    },
+    {
+      "file": "sample_E_recipe.txt",
+      "input_tokens": 843,
+      "output_tokens": 4
+    },
+    {
+      "file": "sample_F_sns.txt",
+      "input_tokens": 801,
+      "output_tokens": 4
+    }
+  ]
+}

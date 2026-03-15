@@ -1,0 +1,50 @@
+{
+  "model": "gemini-2.5-pro",
+  "results": [
+    {
+      "file": "sample_1_hiragana.txt",
+      "input_tokens": 591,
+      "output_tokens": null
+    },
+    {
+      "file": "sample_2_kanji_technical.txt",
+      "input_tokens": 497,
+      "output_tokens": null
+    },
+    {
+      "file": "sample_3_mixed.txt",
+      "input_tokens": 466,
+      "output_tokens": null
+    },
+    {
+      "file": "sample_A_news.txt",
+      "input_tokens": 659,
+      "output_tokens": null
+    },
+    {
+      "file": "sample_B_legal.txt",
+      "input_tokens": 570,
+      "output_tokens": null
+    },
+    {
+      "file": "sample_C_literary.txt",
+      "input_tokens": 506,
+      "output_tokens": null
+    },
+    {
+      "file": "sample_D_business.txt",
+      "input_tokens": 378,
+      "output_tokens": null
+    },
+    {
+      "file": "sample_E_recipe.txt",
+      "input_tokens": 551,
+      "output_tokens": null
+    },
+    {
+      "file": "sample_F_sns.txt",
+      "input_tokens": 465,
+      "output_tokens": null
+    }
+  ]
+}

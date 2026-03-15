@@ -1,0 +1,50 @@
+{
+  "model": "gpt-5-mini",
+  "results": [
+    {
+      "file": "sample_1_hiragana.txt",
+      "input_tokens": 800,
+      "output_tokens": 16
+    },
+    {
+      "file": "sample_2_kanji_technical.txt",
+      "input_tokens": 736,
+      "output_tokens": 16
+    },
+    {
+      "file": "sample_3_mixed.txt",
+      "input_tokens": 635,
+      "output_tokens": 16
+    },
+    {
+      "file": "sample_A_news.txt",
+      "input_tokens": 879,
+      "output_tokens": 16
+    },
+    {
+      "file": "sample_B_legal.txt",
+      "input_tokens": 750,
+      "output_tokens": 16
+    },
+    {
+      "file": "sample_C_literary.txt",
+      "input_tokens": 685,
+      "output_tokens": 16
+    },
+    {
+      "file": "sample_D_business.txt",
+      "input_tokens": 517,
+      "output_tokens": 16
+    },
+    {
+      "file": "sample_E_recipe.txt",
+      "input_tokens": 688,
+      "output_tokens": 16
+    },
+    {
+      "file": "sample_F_sns.txt",
+      "input_tokens": 597,
+      "output_tokens": 16
+    }
+  ]
+}
